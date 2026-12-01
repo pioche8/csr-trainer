@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0c343b"/>
+  <!-- Carroll's pyramid: apex (256,132), base y=372, half-width 140; 4 tiers, 12px gaps; all corners inside the 80% maskable circle (r=204.8) -->
+  <!-- tier 4 economic (base) -->
+  <polygon points="116,372 396,372 369.2,326 142.8,326" fill="#f6f1e4"/>
+  <!-- tier 3 legal -->
+  <polygon points="149.8,314 362.2,314 335.4,268 176.6,268" fill="#f6f1e4"/>
+  <!-- tier 2 ethical -->
+  <polygon points="183.6,256 328.4,256 301.6,210 210.4,210" fill="#f6f1e4"/>
+  <!-- tier 1 philanthropic (apex) in marigold -->
+  <polygon points="217.4,198 294.6,198 256,132" fill="#ffcd6b"/>
+</svg>
