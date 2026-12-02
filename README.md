@@ -6,10 +6,11 @@ A free study app for the CSR & Business Ethics final: practice questions for eve
 
 ## What's inside
 - **Today**: a short daily plan. Due flashcards, then 10 questions (your mistakes first), then 3 "spot the framework" vignettes.
+- **Teach**: each session as a short lesson. The notes section by section, with the diagrams, key terms and a quick check question after each part. Your place is saved.
 - **Quiz**: questions by session (S1–S12), your mistakes, your weak spots, and an exam mix. Every option explains why it is right or wrong.
 - **Cases**: unseen-case practice, either guided (feedback and evidence highlighting) or cold (exam style), plus "spot the framework" drills.
 - **Mock**: two full 90-minute papers (30 knowledge questions + one unseen case with 10 questions). Answers are only marked when you submit.
-- **Learn**: flashcards, a framework self-test, session notes, a glossary, a search box and a checklist for the supplementary videos.
+- **Learn**: flashcards (frameworks and real examples), a framework self-test, session notes with summaries of the class case topics, 65 visuals (models, charts and timelines), a glossary, a search box and a checklist for the supplementary videos.
 
 ## Use it offline
 - **Mac (Safari):** open the link, then File → Add to Dock.

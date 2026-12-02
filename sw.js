@@ -4,8 +4,8 @@
    - skipWaiting + clients.claim, so a corrected answer key activates on the next check
    - activate deletes only other csr-trainer-* caches (the OMIS trainer shares this origin)
    The page decides when to show the "Updated" banner (never during a mock). */
-const BUILD = "9a223fad4790";
-const NOTE = "Diagrams: 16 course models in Learn, the notes and the feedback";
+const BUILD = "44024f36a6e5";
+const NOTE = "Teach mode, 49 new visuals, class-case summaries, new questions and example cards";
 const CACHE = "csr-trainer-" + BUILD;
 const EXTRA = ["manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png",
   "icons/apple-touch-icon.png", "icons/favicon.svg"];
